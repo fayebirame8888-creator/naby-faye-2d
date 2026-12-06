@@ -225,7 +225,7 @@ var STORIES = [
   {file:"333_ep2.mp4", title:"3:33 · Parte 2", shelf:"horror", dur:"1:07", date:"2026-12-06"},
   {file:"compagno_ep1.mp4", title:"Il compagno nuovo · Parte 1", shelf:"horror", dur:"1:07", date:"2026-12-06"},
   {file:"333_ep1.mp4", title:"3:33 · Parte 1", shelf:"horror", dur:"0:44", date:"2026-12-06"},
-  {file:"horror_scelta.mp4", title:"Cosa fai?", shelf:"kit", dur:"0:30", date:"2026-12-01"},
+  {file:"horror_cosa_fai.mp4", title:"Cosa fai? A, B o C", shelf:"kit", dur:"1:07", date:"2026-12-06"},
   {file:"pov_riflesso.mp4", title:"POV: il tuo riflesso", shelf:"kit", dur:"1:07", date:"2026-12-06"},
   {file:"sonno_11giorni.mp4", title:"11 giorni senza dormire", shelf:"kit", dur:"1:07", date:"2026-12-06"},
   {file:"dodici_no.mp4", title:"12 volte no", shelf:"kit", dur:"1:07", date:"2026-12-06"}
@@ -235,7 +235,7 @@ var SHELVES = [
   {id:"vere", title:"Storie vere assurde", sub:"Fatti veri, controllati, che sembrano inventati."},
   {id:"kit", title:"Fatti con il kit", sub:"Un esempio per ogni stile incluso nel kit ReelStoria."}
 ];
-var STYLE_NAMES = {"horror_scelta.mp4":"Horror a scelta","pov_riflesso.mp4":"Storie dal POV","sonno_11giorni.mp4":"Spiegazioni","dodici_no.mp4":"Motivazione"};
+var STYLE_NAMES = {"horror_cosa_fai.mp4":"Horror a scelta","pov_riflesso.mp4":"Storie dal POV","sonno_11giorni.mp4":"Spiegazioni","dodici_no.mp4":"Motivazione"};
 
 var queue = [], qi = 0;
 function isNew(s){ var d=(Date.now()-new Date(s.date+"T00:00:00").getTime())/864e5; return d<3; }

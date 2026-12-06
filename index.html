@@ -159,7 +159,8 @@ function render(){
   var g=document.getElementById("grid");g.innerHTML="";
   items.filter(function(i){return cur==="Tutti"||i[1]===cur||i[2]===cur}).forEach(function(i){
     var d=document.createElement("article");d.className="card";
-    var vid=i[0]==="Horror a scelta"?'<video src="horror_scelta.mp4" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>':'';
+    var vf={"Horror a scelta":"horror_scelta.mp4","Storie dal POV":"storie_pov.mp4","Spiegazione animata":"spiegazione.mp4","Motivazione":"motivazione.mp4"}[i[0]];
+    var vid=vf?'<video src="'+vf+'" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>':'';
     d.innerHTML='<div class="thumb" style="background:'+i[3]+'">'+vid+'<span class="tag">'+i[2]+'</span>'+(vid?'':i[0])+'</div><h3>'+i[0]+'</h3><p>'+i[1]+'</p>';
     g.appendChild(d)});
 }

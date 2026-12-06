@@ -37,6 +37,7 @@ h1{font-size:clamp(2.4rem,6.5vw,4.6rem);line-height:1;letter-spacing:-.04em;marg
 .stage .bar i{display:block;height:100%;width:0;background:var(--hi);border-radius:5px;animation:fill 6s linear infinite}
 @keyframes fill{to{width:100%}}
 @media (prefers-reduced-motion:reduce){.stage .bar i{animation:none;width:60%}html{scroll-behavior:auto}}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}.story{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}.story video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}.story div{padding:12px 16px 16px}.story b{display:block;font-size:1.05rem}.story small{color:var(--mut)}
 section{padding:56px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 10px}
 .sub{color:var(--mut);margin:0 0 28px;max-width:38em}
@@ -74,7 +75,7 @@ footer{padding:36px 0 48px;color:var(--mut);font-size:.88rem;border-top:1px soli
 <div class="wrap">
 <header>
   <a class="logo" href="#top">Reel<b>Storia</b></a>
-  <nav><a href="#catalogo">Catalogo</a><a href="#come">Come funziona</a><a href="#faq">Domande</a><a class="keep" href="#offerta">Prezzo</a></nav>
+  <nav><a href="#storie">Storie</a><a href="#catalogo">Catalogo</a><a href="#come">Come funziona</a><a href="#faq">Domande</a><a class="keep" href="#offerta">Prezzo</a></nav>
 </header>
 
 <main id="top">
@@ -100,6 +101,15 @@ footer{padding:36px 0 48px;color:var(--mut);font-size:.88rem;border-top:1px soli
     <li><b>Copia il prompt</b><span>Incolla il testo in Claude Code e scrivi l’argomento del video. Serve un abbonamento a Claude.</span></li>
     <li><b>Ottieni il video</b><span>Esporti il file MP4 verticale e lo pubblichi dove vuoi.</span></li>
   </ol>
+</section>
+
+<section id="storie">
+  <h2>Ultime storie</h2>
+  <p class="sub">Video a episodi fatti con i prompt del kit. Ogni nuova storia esce qui e su TikTok.</p>
+  <div class="stories" id="stories">
+    <article class="story"><video src="compagno_ep1.mp4" controls playsinline preload="metadata"></video><div><b>Il compagno nuovo · Ep. 1</b><small>Mistero · 1 min</small></div></article>
+    <article class="story"><video src="333_ep1.mp4" controls playsinline preload="metadata"></video><div><b>3:33 · Ep. 1</b><small>Horror · 44 s</small></div></article>
+  </div>
 </section>
 
 <section id="catalogo">
